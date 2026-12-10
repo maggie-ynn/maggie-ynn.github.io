@@ -1,6 +1,9 @@
 ---
 permalink: /robots.txt
 ---
+User-agent: WebScribeBot
+Disallow: /
+
 User-agent: *
 Disallow:
 
